@@ -1,497 +1,403 @@
 const TRANSLATIONS = {
     pt: {
-        pageTitle: "Clutch.jcs Solutions | Sites Interativos & Landing Pages de Alto Impacto",
+        pageTitle: "Clutch.jcs Solutions — Estúdio de Experiências Web Interativas",
+        "brand.sub": "Luanda · Studio",
         "nav.projects": "Projetos",
         "nav.process": "Processo",
-        "nav.services": "Serviços",
-        "nav.about": "Sobre",
+        "nav.about": "Estúdio",
         "nav.contact": "Contacto",
-        "header.cta": "WhatsApp",
-        "hero.badge": "Luanda, Angola · Projetos Globais",
-        "hero.title": "Sites interativos que <em>vendem no WhatsApp.</em>",
-        "hero.lead": "Design cinematográfico, micro-animações fluidas e velocidade extrema no telemóvel — para negócios em Angola, Portugal, Brasil e mercado internacional.",
+        "header.cta": "Iniciar Projeto",
+        "hero.status": "Disponível · Luanda & Remoto Global",
+        "hero.title": '<span class="mask-line"><span class="mask-inner">Experiências web</span></span><span class="mask-line"><span class="mask-inner"><em>que fazem marcas</em></span></span><span class="mask-line"><span class="mask-inner">vender no WhatsApp.</span></span>',
+        "hero.lead": "Direção de arte editorial, movimento fluido e velocidade cirúrgica no telemóvel — construídos sob medida para negócios em Angola, Portugal, Brasil e mercado global.",
         "hero.ctaPrimary": "Falar no WhatsApp",
-        "hero.ctaSecondary": "Explorar 8 demos",
-        "stage.live": "Demo ao vivo",
-        "stage.open": "Abrir demo ao vivo",
-        "stage.tab0": "Loja",
-        "stage.tab1": "Barbearia",
-        "stage.tab2": "Salão",
-        "stage.tab3": "Imobiliária",
-        "statement.kicker": "8 DEMOS NO AR · 100% RESPONSIVO · PT/EN & MULTI-MOEDA",
-        "statement.lines": '<span>DESIGN QUE</span><span class="fade-line">CONVERTE NO WHATSAPP</span>',
-        "projects.eyebrow": "Trabalhos selecionados",
-        "projects.title": "Demos prontas para <em>inspirar o teu site.</em>",
-        "projects.subtitle": "Todas as demos incluem troca PT/EN, multi-moeda (Kz, US$, €, R$) e conversão direta para WhatsApp.",
-        "projects.open": "Abrir projeto",
+        "hero.ctaSecondary": "Explorar Arquivo (08)",
+        "hero.scroll": "Scroll para explorar",
+        "stage.open": "Abrir experiência",
+        "stage.t0": "TechZone",
+        "stage.t1": "Vértice",
+        "stage.t2": "Lumière",
+        "stage.t3": "Áurea",
+        "marquee.text": "<span>DIREÇÃO DE ARTE EDITORIAL</span><i>✦</i><span>CONVERSÃO NO WHATSAPP</span><i>✦</i><span>PT/EN &amp; MULTI-MOEDA (KZ · € · $ · R$)</span><i>✦</i><span>ZERO OVERFLOW MOBILE</span><i>✦</i><span>MOTION DESIGN FLUIDO</span><i>✦</i>",
+        "projects.eyebrow": "Arquivo Selecionado · 2026",
+        "projects.title": "Oito universos digitais,<br><em>cada um com alma própria.</em>",
         "filter.all": "Todos",
         "filter.commerce": "Comércio & Beleza",
         "filter.healthEdu": "Saúde & Ensino",
-        "filter.corporate": "Empresas & Imobiliário",
-        "p1.cat": "Comércio Online",
-        "p1.title": "TechZone Luanda (Store)",
-        "p1.desc": "Loja cinematográfica com palco interativo, catálogo multi-moeda e carrinho lateral que envia pedidos ao WhatsApp.",
-        "p2.cat": "Barbearia",
-        "p2.title": "Vértice Barbearia",
-        "p2.desc": "Landing page masculina em PT/EN com palco interativo, multi-moeda e marcação direta no WhatsApp.",
-        "p8.cat": "Salão de Beleza",
-        "p8.title": "Lumière Estúdio de Beleza",
-        "p8.desc": "Estética editorial seda/veludo em PT/EN para cabelo, maquilhagem e unhas com reserva instantânea.",
-        "p3.cat": "Saúde",
-        "p3.title": "Clínica PrimeCare",
-        "p3.desc": "Layout sereno em PT/EN com especialidades interativas, taxas claras e agendamento pelo WhatsApp.",
-        "p4.cat": "Educação",
-        "p4.title": "Academia Horizonte",
-        "p4.desc": "Formação prática em PT/EN e multi-moeda com catálogo filtrável e pré-inscrição no WhatsApp.",
-        "p5.cat": "Negócios",
-        "p5.title": "Nexo Digital Studio",
-        "p5.desc": "Landing page editorial em PT/EN e multi-moeda com planos transparentes e proposta rápida.",
-        "p6.cat": "Imobiliário",
-        "p6.title": "Áurea Imobiliária",
-        "p6.desc": "Vitrine de luxo em PT/EN com filtros venda/arrendamento, conversão multi-moeda e visitas.",
-        "p7.cat": "Construção Civil",
-        "p7.title": "Vanguard Engenharia",
-        "p7.desc": "Site institucional em PT/EN com simulador interativo de orçamento por m² e pedido no WhatsApp.",
-        "tag.conversion": "Carrinho + WhatsApp",
-        "tag.booking": "Marcações",
-        "tag.salon": "Editorial & VIP",
-        "tag.trust": "Alta credibilidade",
-        "tag.courses": "Cursos & Inscrições",
-        "tag.direct": "Mensagem direta",
-        "tag.editorial": "Estética premium",
-        "tag.institutional": "Simulador m²",
-        "process.eyebrow": "Como trabalhamos",
-        "process.title": "Do primeiro contacto ao site no ar <em>em 3 passos simples.</em>",
-        "process.s1.title": "Diagnóstico & Ideia",
-        "process.s1.desc": "Alinhamos no WhatsApp os teus serviços, preços e o objetivo principal da página (vendas, reservas ou orçamentos).",
-        "process.s2.title": "Design & Demo Interativa",
-        "process.s2.desc": "Desenvolvo uma prévia real e animada para testares diretamente no teu telemóvel antes de aprovar.",
-        "process.s3.title": "Ajustes & Publicação",
-        "process.s3.desc": "Refinamos cada detalhe e colocamos o site online, leve e pronto para partilhar no Instagram e WhatsApp.",
-        "services.eyebrow": "Soluções",
-        "services.title": "O que posso construir <em>para a tua marca.</em>",
-        "services.subtitle": "Interatividade de marca internacional, leveza no telemóvel e conversão real no WhatsApp.",
-        "services.c1.title": "Landing Pages Interativas",
-        "services.c1.desc": "Páginas com transições de cor, palco interativo e chamadas diretas para pedidos ou marcações no WhatsApp.",
-        "services.c2.title": "Sites Comerciais Multi-Moeda",
-        "services.c2.desc": "Prontos para vender em Angola (Kz), Portugal (€), Brasil (R$) e mercado global (US$) num único link.",
-        "services.c3.title": "Demos Personalizadas",
-        "services.c3.desc": "Apresentações sob medida para elevar imediatamente a perceção de valor do teu negócio.",
-        "about.eyebrow": "Quem está por trás",
+        "filter.corporate": "Empresas & Obras",
+        "manifesto.lines": '<span>MENOS RUÍDO.</span><span class="outline-line">Mais desejo.</span><span>MAIS CLIENTES.</span>',
+        "process.eyebrow": "Como construímos",
+        "process.title": "Do primeiro olá ao site no ar <em>em 3 movimentos.</em>",
+        "process.s1.title": "Direção & Estratégia",
+        "process.s1.desc": "Definimos no WhatsApp a identidade, os preços (Kz, €, US$ ou R$) e o percurso exato para o visitante fechar contigo sem fricção.",
+        "process.s2.title": "Arte, Movimento & Demo Viva",
+        "process.s2.desc": "Crio um protótipo real e animado — sem templates genéricos — para testares a fluidez no teu próprio telemóvel antes da entrega.",
+        "process.s3.title": "Polimento & Publicação",
+        "process.s3.desc": "Validamos cada detalhe de contraste e performance em redes móveis, e publicamos o link pronto para Instagram, Google e WhatsApp.",
+        "about.eyebrow": "O Estúdio",
         "about.role": "Fundador da Clutch.jcs Solutions · Luanda, Angola",
-        "about.p1": "Construo sites que fazem empresas parecerem tão fortes online quanto são no mundo real — combinando estética editorial de luxo, micro-animações fluidas e carregamento rápido mesmo em redes móveis.",
-        "about.p2": "Em cada projeto cuido da primeira impressão, do contraste impecável, da fluidez no telemóvel e da conversão direta no WhatsApp.",
-        "skills.motion": "Motion UI",
-        "skills.mobile": "Mobile-First",
-        "skills.whatsapp": "Conversão WhatsApp",
-        "contact.eyebrow": "Vamos trabalhar juntos",
-        "contact.title": "Pronto para um site <em>inesquecível?</em>",
-        "contact.lead": "Envia os detalhes pelo formulário para abrir a mensagem pronta no WhatsApp (mais rápido) ou fala diretamente por qualquer canal abaixo.",
-        "form.nameLabel": "Nome",
-        "form.namePlaceholder": "O teu nome ou empresa",
+        "about.p1": "Acredito que um negócio sério merece muito mais do que um modelo estático. Construo experiências digitais sob medida que combinam tipografia expressiva, movimento intencional e conversão imediata no WhatsApp.",
+        "about.p2": "Cada página nasce leve em HTML5, CSS3 e JavaScript puro — rápida em dados móveis em Luanda e pronta para impressionar clientes em Portugal, Brasil, Europa e EUA.",
+        "about.m1": "Demos ao vivo",
+        "about.m2": "Moedas suportadas",
+        "about.m3": "Resposta direta",
+        "contact.eyebrow": "Vamos criar juntos",
+        "contact.title": "O próximo site memorável pode ser <em>o teu.</em>",
+        "contact.lead": "Envia a tua ideia pelo formulário para abrir a conversa pronta no WhatsApp — ou escolhe qualquer canal direto abaixo.",
+        "form.kicker": "BRIEFING RÁPIDO",
+        "form.heading": "Fala sobre o teu projeto",
+        "form.nameLabel": "Nome ou empresa",
+        "form.namePlaceholder": "O teu nome ou marca",
         "form.emailLabel": "Email (opcional para WhatsApp)",
         "form.emailPlaceholder": "teu@email.com",
-        "form.typeLabel": "Tipo de projeto",
+        "form.typeLabel": "Tipo de experiência",
         "form.typePlaceholder": "Seleciona uma opção",
         "form.optLanding": "Landing Page Interativa",
-        "form.optBusiness": "Site Comercial",
+        "form.optBusiness": "Site Comercial Multi-Moeda",
         "form.optDemo": "Demo Personalizada",
-        "form.optRedesign": "Redesign de Site",
-        "form.messageLabel": "Detalhes do projeto",
-        "form.messagePlaceholder": "Conta-me o que faz o teu negócio e o que gostarias de mostrar no site...",
+        "form.optRedesign": "Redesign Editorial",
+        "form.messageLabel": "Objetivo do projeto",
+        "form.messagePlaceholder": "Conta-me o que faz a tua marca e o que queres alcançar...",
         "form.submitWhatsapp": "Enviar por WhatsApp",
         "form.submitEmail": "Enviar por Email",
-        "footer.location": "Luanda, Angola · Web Design & Experiências Interativas",
-        waQuickMsg: "Olá Milicrisney! Vi o teu portfólio da Clutch.jcs Solutions e quero falar sobre um site interativo para o meu negócio.",
-        showingCount: (n) => (n === 1 ? "A mostrar 1 projeto" : `A mostrar ${n} projetos`),
-        formErrorRequired: "Preenche o teu nome, o tipo de projeto e os detalhes antes de enviar.",
-        formErrorEmail: "Verifica o endereço de email inserido.",
-        formSuccessWa: "A abrir o WhatsApp com a tua mensagem pronta...",
-        formSuccessEmail: "A abrir o Gmail com os detalhes do teu pedido...",
+        waQuickMsg: "Olá Milicrisney! Vi o teu portfólio da Clutch.jcs Solutions e quero falar sobre um site interativo.",
+        errReq: "Preenche o teu nome, o tipo de experiência e o objetivo do projeto.",
+        errEmail: "Verifica o endereço de email inserido.",
+        okWa: "A abrir o WhatsApp com o teu briefing pronto...",
+        okEmail: "A abrir o Gmail com o teu briefing...",
         msgHeading: "Novo pedido de projeto — Clutch.jcs Solutions",
-        msgLabels: { name: "Nome", email: "Email", project: "Tipo de projeto", details: "Detalhes", notProvided: "Não informado" },
+        msgLabels: { name: "Nome", email: "Email", project: "Experiência", details: "Objetivo", none: "Não informado" },
     },
     en: {
-        pageTitle: "Clutch.jcs Solutions | Interactive Websites & High-Impact Landing Pages",
-        "nav.projects": "Projects",
+        pageTitle: "Clutch.jcs Solutions — Interactive Digital Experience Studio",
+        "brand.sub": "Luanda · Studio",
+        "nav.projects": "Work",
         "nav.process": "Process",
-        "nav.services": "Services",
-        "nav.about": "About",
+        "nav.about": "Studio",
         "nav.contact": "Contact",
-        "header.cta": "WhatsApp",
-        "hero.badge": "Luanda, Angola · Global Projects",
-        "hero.title": "Interactive websites built to <em>sell on WhatsApp.</em>",
-        "hero.lead": "Cinematic visual craft, fluid micro-animations, and ultra-fast mobile UX — tailored for brands in Angola, Portugal, Brazil, and global markets.",
+        "header.cta": "Start Project",
+        "hero.status": "Available · Luanda & Worldwide Remote",
+        "hero.title": '<span class="mask-line"><span class="mask-inner">Web experiences</span></span><span class="mask-line"><span class="mask-inner"><em>crafted to convert</em></span></span><span class="mask-line"><span class="mask-inner">straight on WhatsApp.</span></span>',
+        "hero.lead": "Editorial art direction, fluid motion design, and razor-sharp mobile speed — custom-built for brands in Angola, Portugal, Brazil, and global markets.",
         "hero.ctaPrimary": "Chat on WhatsApp",
-        "hero.ctaSecondary": "Explore 8 demos",
-        "stage.live": "Live demo",
-        "stage.open": "Open live demo",
-        "stage.tab0": "Store",
-        "stage.tab1": "Barbershop",
-        "stage.tab2": "Salon",
-        "stage.tab3": "Real Estate",
-        "statement.kicker": "8 LIVE DEMOS · 100% RESPONSIVE · PT/EN & MULTI-CURRENCY",
-        "statement.lines": '<span>DESIGN BUILT TO</span><span class="fade-line">CONVERT ON WHATSAPP</span>',
-        "projects.eyebrow": "Selected work",
-        "projects.title": "Live demos ready to <em>inspire your brand.</em>",
-        "projects.subtitle": "Every demo supports PT/EN switching, multi-currency (Kz, US$, €, R$), and direct WhatsApp conversion.",
-        "projects.open": "Open project",
+        "hero.ctaSecondary": "Explore Archive (08)",
+        "hero.scroll": "Scroll to explore",
+        "stage.open": "Open experience",
+        "stage.t0": "TechZone",
+        "stage.t1": "Vértice",
+        "stage.t2": "Lumière",
+        "stage.t3": "Áurea",
+        "marquee.text": "<span>EDITORIAL ART DIRECTION</span><i>✦</i><span>DIRECT WHATSAPP CONVERSION</span><i>✦</i><span>PT/EN &amp; MULTI-CURRENCY (KZ · € · $ · R$)</span><i>✦</i><span>ZERO MOBILE OVERFLOW</span><i>✦</i><span>FLUID MOTION DESIGN</span><i>✦</i>",
+        "projects.eyebrow": "Selected Archive · 2026",
+        "projects.title": "Eight digital worlds,<br><em>each with its own pulse.</em>",
         "filter.all": "All",
         "filter.commerce": "Commerce & Beauty",
         "filter.healthEdu": "Health & Education",
         "filter.corporate": "Corporate & Real Estate",
-        "p1.cat": "Online Store",
-        "p1.title": "TechZone Luanda (Store)",
-        "p1.desc": "Cinematic tech storefront with color-morphing stage, multi-currency catalog, and WhatsApp checkout cart.",
-        "p2.cat": "Barbershop",
-        "p2.title": "Vértice Barbershop",
-        "p2.desc": "Dedicated men's grooming site in PT/EN with interactive showcase, multi-currency pricing, and WhatsApp booking.",
-        "p8.cat": "Beauty Salon",
-        "p8.title": "Lumière Beauty Studio",
-        "p8.desc": "Luxury silk-and-velvet PT/EN salon experience for hair, makeup, and nails with instant reservations.",
-        "p3.cat": "Healthcare",
-        "p3.title": "PrimeCare Clinic",
-        "p3.desc": "Calm PT/EN medical showcase with interactive specialties, transparent fees, and WhatsApp scheduling.",
-        "p4.cat": "Education",
-        "p4.title": "Horizonte Academy",
-        "p4.desc": "Hands-on training showcase in PT/EN & multi-currency with filterable tracks and WhatsApp registration.",
-        "p5.cat": "Business",
-        "p5.title": "Nexo Digital Studio",
-        "p5.desc": "Editorial PT/EN & multi-currency agency landing page with clear pricing tiers and WhatsApp briefs.",
-        "p6.cat": "Real Estate",
-        "p6.title": "Áurea Real Estate",
-        "p6.desc": "Luxury PT/EN property portfolio with sale/lease filters, live multi-currency pricing, and viewing tours.",
-        "p7.cat": "Construction",
-        "p7.title": "Vanguard Engineering",
-        "p7.desc": "Institutional PT/EN construction site featuring an interactive m² budget estimator and WhatsApp quotes.",
-        "tag.conversion": "Cart + WhatsApp",
-        "tag.booking": "Bookings",
-        "tag.salon": "Editorial & VIP",
-        "tag.trust": "High trust",
-        "tag.courses": "Courses & Seats",
-        "tag.direct": "Direct messaging",
-        "tag.editorial": "Premium look",
-        "tag.institutional": "m² Estimator",
-        "process.eyebrow": "How we work",
-        "process.title": "From first message to live website <em>in 3 simple steps.</em>",
-        "process.s1.title": "Discovery & Strategy",
-        "process.s1.desc": "We align on WhatsApp around your services, pricing, and main conversion goal (sales, bookings, or quotes).",
-        "process.s2.title": "Interactive Live Demo",
-        "process.s2.desc": "I build a real animated preview so you can test the experience directly on your phone before launch.",
+        "manifesto.lines": '<span>LESS NOISE.</span><span class="outline-line">More desire.</span><span>MORE CLIENTS.</span>',
+        "process.eyebrow": "How we craft",
+        "process.title": "From first hello to live launch <em>in 3 moves.</em>",
+        "process.s1.title": "Direction & Strategy",
+        "process.s1.desc": "We align on WhatsApp around brand positioning, currencies (Kz, €, US$, or R$), and the shortest path to client inquiries.",
+        "process.s2.title": "Art, Motion & Live Demo",
+        "process.s2.desc": "I craft a working animated preview — never a generic template — so you can feel it directly on your phone before launch.",
         "process.s3.title": "Polish & Launch",
-        "process.s3.desc": "We refine every detail and publish your lightweight site ready to share on Instagram and WhatsApp.",
-        "services.eyebrow": "Solutions",
-        "services.title": "What I can build <em>for your brand.</em>",
-        "services.subtitle": "International-grade interactivity, mobile speed, and direct WhatsApp inquiries.",
-        "services.c1.title": "Interactive Landing Pages",
-        "services.c1.desc": "Pages with smooth color transitions, floating hero stages, and frictionless WhatsApp conversion.",
-        "services.c2.title": "Multi-Currency Business Sites",
-        "services.c2.desc": "Ready to sell across Angola (Kz), Europe (€), Brazil (R$), and global USD markets from one link.",
-        "services.c3.title": "Custom Brand Demos",
-        "services.c3.desc": "Tailored live showcases engineered to instantly elevate your brand's perceived value.",
-        "about.eyebrow": "Behind the studio",
+        "process.s3.desc": "Every contrast ratio, motion curve, and mobile viewport is verified before publishing your link for Instagram, Google, and WhatsApp.",
+        "about.eyebrow": "The Studio",
         "about.role": "Founder of Clutch.jcs Solutions · Luanda, Angola",
-        "about.p1": "I craft websites that make businesses look as strong online as they are in real life — blending luxury editorial craft, fluid motion, and fast mobile performance.",
-        "about.p2": "Every project is built with sharp contrast, zero mobile friction, and clear WhatsApp conversion paths.",
-        "skills.motion": "Motion UI",
-        "skills.mobile": "Mobile-First",
-        "skills.whatsapp": "WhatsApp Conversion",
-        "contact.eyebrow": "Let's work together",
-        "contact.title": "Ready for an <em>unforgettable website?</em>",
-        "contact.lead": "Fill out the form to open a ready-to-send WhatsApp message (fastest) or reach out via any direct channel below.",
-        "form.nameLabel": "Name",
-        "form.namePlaceholder": "Your name or company",
+        "about.p1": "A serious brand deserves far more than a static template. I craft bespoke web experiences blending expressive editorial typography, purposeful motion, and instant WhatsApp conversion.",
+        "about.p2": "Every site is hand-coded in lightweight HTML5, CSS3, and vanilla JavaScript — blazing fast on mobile data in Luanda and built to impress clients in Europe, Brazil, and the US.",
+        "about.m1": "Live demos",
+        "about.m2": "Active currencies",
+        "about.m3": "Direct reply",
+        "contact.eyebrow": "Let's build together",
+        "contact.title": "The next unforgettable site could be <em>yours.</em>",
+        "contact.lead": "Share your brief below to open a ready-to-send WhatsApp chat — or reach out directly through any channel.",
+        "form.kicker": "QUICK BRIEF",
+        "form.heading": "Tell me about your project",
+        "form.nameLabel": "Name or company",
+        "form.namePlaceholder": "Your name or brand",
         "form.emailLabel": "Email (optional for WhatsApp)",
         "form.emailPlaceholder": "your@email.com",
-        "form.typeLabel": "Project type",
+        "form.typeLabel": "Experience type",
         "form.typePlaceholder": "Select an option",
         "form.optLanding": "Interactive Landing Page",
-        "form.optBusiness": "Business Website",
-        "form.optDemo": "Custom Demo",
-        "form.optRedesign": "Website Redesign",
-        "form.messageLabel": "Project details",
-        "form.messagePlaceholder": "Tell me about your business and what you want to showcase...",
+        "form.optBusiness": "Multi-Currency Business Site",
+        "form.optDemo": "Custom Brand Demo",
+        "form.optRedesign": "Editorial Redesign",
+        "form.messageLabel": "Project goal",
+        "form.messagePlaceholder": "Tell me about your brand and what you want to achieve...",
         "form.submitWhatsapp": "Send via WhatsApp",
         "form.submitEmail": "Send via Email",
-        "footer.location": "Luanda, Angola · Web Design & Interactive Experiences",
-        waQuickMsg: "Hi Milicrisney! I saw your Clutch.jcs Solutions portfolio and would like to talk about an interactive website for my business.",
-        showingCount: (n) => (n === 1 ? "Showing 1 project" : `Showing ${n} projects`),
-        formErrorRequired: "Please fill in your name, project type, and details before sending.",
-        formErrorEmail: "Please enter a valid email address.",
-        formSuccessWa: "Opening WhatsApp with your message ready...",
-        formSuccessEmail: "Opening Gmail with your project request...",
-        msgHeading: "New project request — Clutch.jcs Solutions",
-        msgLabels: { name: "Name", email: "Email", project: "Project type", details: "Details", notProvided: "Not provided" },
+        waQuickMsg: "Hi Milicrisney! I saw your Clutch.jcs Solutions studio portfolio and would like to talk about an interactive website.",
+        errReq: "Please fill in your name, experience type, and project goal.",
+        errEmail: "Please enter a valid email address.",
+        okWa: "Opening WhatsApp with your brief ready...",
+        okEmail: "Opening Gmail with your brief...",
+        msgHeading: "New project brief — Clutch.jcs Solutions",
+        msgLabels: { name: "Name", email: "Email", project: "Experience", details: "Goal", none: "Not provided" },
     },
 };
 
-const STAGE_ITEMS = [
+const HERO_UNIVERSES = [
     {
-        word: "TECHZONE",
-        edge: "#06131c",
-        center: "#104556",
-        accent: "#34d399",
-        glow: "rgba(52, 211, 153, 0.36)",
-        image: "assets/project-store.jpg",
-        url: "https://clutchjcs26.github.io/landing-store/",
-        pt: {
-            eyebrow: "01 · E-COMMERCE & CARRINHO",
-            tag: "Comércio Online",
-            title: "TechZone Luanda",
-            desc: "Loja cinematográfica com troca de universos de produto, multi-moeda e carrinho direto ao WhatsApp.",
-            chipTop: "Kz · US$ · € · R$",
-            chipBot: "Carrinho Interativo",
-            specs: ["Palco com transição de cor 100vh", "Carrinho lateral com cálculo automático", "PT/EN + 4 moedas integradas"],
-        },
-        en: {
-            eyebrow: "01 · E-COMMERCE & CART",
-            tag: "Online Store",
-            title: "TechZone Luanda",
-            desc: "Cinematic storefront with color-morphing product universes, multi-currency, and WhatsApp cart.",
-            chipTop: "Kz · US$ · € · R$",
-            chipBot: "Live Cart Drawer",
-            specs: ["Full-bleed color-morphing Hero", "Slide-out cart with live totals", "PT/EN + 4 currencies built in"],
-        },
+        word: "TECHZONE", edge: "#06131c", center: "#114558", accent: "#34d399", glow: "rgba(52, 211, 153, 0.34)",
+        image: "assets/project-store.jpg", url: "https://clutchjcs26.github.io/landing-store/",
+        pt: { idx: "01 / 04 — E-COMMERCE", cat: "Comércio Online", tag: "PT/EN · 4 Moedas", title: "TechZone Luanda", desc: "Vitrine cinematográfica com troca de universos, 4 moedas e carrinho funcional direto ao WhatsApp." },
+        en: { idx: "01 / 04 — E-COMMERCE", cat: "Online Store", tag: "PT/EN · 4 Currencies", title: "TechZone Luanda", desc: "Cinematic tech storefront with color-morphing showcase, 4 currencies, and live WhatsApp cart." },
     },
     {
-        word: "VÉRTICE",
-        edge: "#120c08",
-        center: "#452c16",
-        accent: "#e5b96c",
-        glow: "rgba(229, 185, 108, 0.35)",
-        image: "assets/project-barbershop.jpg",
-        url: "https://clutchjcs26.github.io/landing-barbershop/",
-        pt: {
-            eyebrow: "02 · BARBEARIA DE ASSINATURA",
-            tag: "Grooming VIP",
-            title: "Vértice Barbearia",
-            desc: "Experiência masculina obsidian & ouro com seleção múltipla de serviços e marcação em 30 segundos.",
-            chipTop: "Soma em tempo real",
-            chipBot: "Marcação WhatsApp",
-            specs: ["Escolha de serviços + total ao vivo", "Seleção de barbeiro e horário", "PT/EN + Kz, US$, € e R$"],
-        },
-        en: {
-            eyebrow: "02 · SIGNATURE BARBERSHOP",
-            tag: "VIP Grooming",
-            title: "Vértice Barbershop",
-            desc: "Obsidian & champagne-gold men's club with multi-service selection and 30-second WhatsApp booking.",
-            chipTop: "Live service totals",
-            chipBot: "WhatsApp Booking",
-            specs: ["Multi-service picker + live total", "Barber & time slot selector", "PT/EN + Kz, US$, €, BRL"],
-        },
+        word: "VÉRTICE", edge: "#130d09", center: "#4a2e17", accent: "#e5b96c", glow: "rgba(229, 185, 108, 0.34)",
+        image: "assets/project-barbershop.jpg", url: "https://clutchjcs26.github.io/landing-barbershop/",
+        pt: { idx: "02 / 04 — BARBEARIA VIP", cat: "Grooming Masculino", tag: "Agenda + Total Live", title: "Vértice Barbearia", desc: "Estética obsidian & ouro com seleção múltipla de serviços, barbeiros e marcação em 30s no WhatsApp." },
+        en: { idx: "02 / 04 — VIP BARBERSHOP", cat: "Men's Grooming", tag: "Live Total Booking", title: "Vértice Barbershop", desc: "Obsidian & champagne-gold club with multi-service totals, barber picker, and 30s WhatsApp booking." },
     },
     {
-        word: "LUMIÈRE",
-        edge: "#170b13",
-        center: "#52253e",
-        accent: "#f0a08d",
-        glow: "rgba(240, 160, 141, 0.35)",
-        image: "https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1000&q=80",
-        url: "https://clutchjcs26.github.io/landing-beautysalon/",
-        pt: {
-            eyebrow: "03 · SALÃO EDITORIAL",
-            tag: "Beleza & Spa",
-            title: "Lumière Estúdio",
-            desc: "Estética de revista em seda e veludo para cabelo, maquilhagem, unhas e pacotes de eventos.",
-            chipTop: "Menu Filtrável",
-            chipBot: "Reserva VIP",
-            specs: ["Palco interativo de tratamentos", "Montador de pacote com duração", "PT/EN + Multi-moeda"],
-        },
-        en: {
-            eyebrow: "03 · EDITORIAL SALON",
-            tag: "Beauty & Spa",
-            title: "Lumière Studio",
-            desc: "Magazine-grade silk & velvet beauty studio for hair, makeup, gel nails, and bridal packages.",
-            chipTop: "Filterable Menu",
-            chipBot: "VIP Reservations",
-            specs: ["Interactive treatment stage", "Package builder with duration", "PT/EN + Multi-currency"],
-        },
+        word: "LUMIÈRE", edge: "#170b13", center: "#54263f", accent: "#f0a08d", glow: "rgba(240, 160, 141, 0.34)",
+        image: "https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1000&q=80", url: "https://clutchjcs26.github.io/landing-beautysalon/",
+        pt: { idx: "03 / 04 — SALÃO EDITORIAL", cat: "Beleza & Spa", tag: "Seda & Veludo", title: "Lumière Estúdio", desc: "Direção de arte de revista para cabelo, maquilhagem e nail bar com montador de pacote VIP." },
+        en: { idx: "03 / 04 — EDITORIAL SALON", cat: "Beauty & Spa", tag: "Silk & Velvet", title: "Lumière Studio", desc: "Magazine-grade beauty showcase for hair, makeup, and gel nails with custom VIP package builder." },
     },
     {
-        word: "ÁUREA",
-        edge: "#0a0d14",
-        center: "#2f2a1f",
-        accent: "#d4af68",
-        glow: "rgba(212, 175, 104, 0.34)",
-        image: "assets/project-realestate.webp",
-        url: "https://clutchjcs26.github.io/landing-real-estate-company/",
-        pt: {
-            eyebrow: "04 · IMOBILIÁRIO DE LUXO",
-            tag: "Alto Padrão",
-            title: "Áurea Imobiliária",
-            desc: "Portfólio exclusivo para venda e arrendamento com visitas presenciais ou por vídeo HD para diáspora.",
-            chipTop: "Venda & Arrendamento",
-            chipBot: "Visitas Privadas",
-            specs: ["Conversão imediata Kz/$/€/R$", "Filtros rápidos de imóveis", "Agendamento direto no WhatsApp"],
-        },
-        en: {
-            eyebrow: "04 · LUXURY REAL ESTATE",
-            tag: "Prime Properties",
-            title: "Áurea Real Estate",
-            desc: "Curated residences for sale and lease with in-person or HD video tours for global buyers.",
-            chipTop: "Sale & Lease",
-            chipBot: "Private Viewings",
-            specs: ["Instant Kz/$/€/R$ pricing", "Fast property filtering", "Direct WhatsApp scheduling"],
-        },
+        word: "ÁUREA", edge: "#0a0d14", center: "#322b1e", accent: "#d4af68", glow: "rgba(212, 175, 104, 0.34)",
+        image: "assets/project-realestate.webp", url: "https://clutchjcs26.github.io/landing-real-estate-company/",
+        pt: { idx: "04 / 04 — IMOBILIÁRIO", cat: "Alto Padrão", tag: "Venda & Arrendamento", title: "Áurea Imobiliária", desc: "Curadoria de imóveis de luxo com conversão instantânea em Kz, €, US$ e R$ + visitas privadas." },
+        en: { idx: "04 / 04 — REAL ESTATE", cat: "Luxury Living", tag: "Sale & Lease", title: "Áurea Real Estate", desc: "Prime residences with live Kz/€/$/R$ conversion and in-person or HD video tour booking." },
     },
 ];
 
+const ARCHIVE_PROJECTS = [
+    { num: "01", cat: "commerce", img: "assets/project-store.jpg", url: "https://clutchjcs26.github.io/landing-store/", pt: { title: "TechZone Luanda", type: "Comércio Online", tag: "Carrinho + Multi-moeda", desc: "Vitrine cinematográfica com palco interativo, 4 moedas e carrinho lateral que envia o pedido pronto ao WhatsApp." }, en: { title: "TechZone Luanda", type: "Online Store", tag: "Cart + Multi-currency", desc: "Cinematic storefront with color-morphing Hero, 4 currencies, and live slide-out WhatsApp cart." } },
+    { num: "02", cat: "commerce", img: "assets/project-barbershop.jpg", url: "https://clutchjcs26.github.io/landing-barbershop/", pt: { title: "Vértice Barbearia", type: "Barbearia Exclusiva", tag: "Marcações Live", desc: "Landing page masculina obsidian & ouro com soma automática de serviços e marcação direta no WhatsApp." }, en: { title: "Vértice Barbershop", type: "Men's Grooming", tag: "Live Booking", desc: "Obsidian & gold grooming club with live service totals, barber picker, and direct WhatsApp booking." } },
+    { num: "03", cat: "commerce", img: "https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1000&q=80", url: "https://clutchjcs26.github.io/landing-beautysalon/", pt: { title: "Lumière Estúdio", type: "Salão de Beleza", tag: "Editorial & VIP", desc: "Estética clara/veludo em PT/EN para cabelo, maquilhagem e unhas com reserva personalizada." }, en: { title: "Lumière Studio", type: "Beauty Salon", tag: "Editorial & VIP", desc: "Silk-and-velvet PT/EN beauty studio for hair, makeup, and gel nails with custom reservations." } },
+    { num: "04", cat: "health-edu", img: "assets/project-clinic.jpg", url: "https://clutchjcs26.github.io/landing-clinic/", pt: { title: "Clínica PrimeCare", type: "Saúde", tag: "Especialidades + Agenda", desc: "Layout clínico sereno em PT/EN e multi-moeda com pré-seleção de médicos e marcação pelo WhatsApp." }, en: { title: "PrimeCare Clinic", type: "Healthcare", tag: "Specialties + Booking", desc: "Calm PT/EN clinical site with interactive specialties, multi-currency fees, and WhatsApp scheduling." } },
+    { num: "05", cat: "health-edu", img: "assets/project-school.jpg", url: "https://clutchjcs26.github.io/landing-school/", pt: { title: "Academia Horizonte", type: "Educação", tag: "Cursos & Inscrições", desc: "Formação prática em PT/EN e 4 moedas com filtros por área e pré-inscrição imediata." }, en: { title: "Horizonte Academy", type: "Education", tag: "Courses & Seats", desc: "Practical training hub in PT/EN & 4 currencies with filterable tracks and instant enrollment." } },
+    { num: "06", cat: "corporate", img: "assets/project-realestate.webp", url: "https://clutchjcs26.github.io/landing-real-estate-company/", pt: { title: "Áurea Imobiliária", type: "Imobiliário", tag: "Venda & Arrendamento", desc: "Portfólio de alto padrão com filtros rápidos, conversão multi-moeda e agendamento de visitas." }, en: { title: "Áurea Real Estate", type: "Real Estate", tag: "Sale & Lease", desc: "Luxury property showcase with fast filters, live multi-currency pricing, and private viewing booking." } },
+    { num: "07", cat: "corporate", img: "assets/project-construction.jpg", url: "https://clutchjcs26.github.io/website-construction/", pt: { title: "Vanguard Engenharia", type: "Construção Civil", tag: "Simulador m²", desc: "Site institucional com simulador interativo de orçamento por m² em Kz/$/€/R$ ligado ao WhatsApp." }, en: { title: "Vanguard Engineering", type: "Construction", tag: "m² Estimator", desc: "Civil engineering showcase with an interactive m² budget estimator linked straight to WhatsApp." } },
+    { num: "08", cat: "corporate", img: "assets/project-business.jpg", url: "https://clutchjcs26.github.io/landing-page/", pt: { title: "Nexo Digital Studio", type: "Negócios Digitais", tag: "Planos Multi-moeda", desc: "Landing page editorial de consultoria com planos transparentes e envio rápido de proposta." }, en: { title: "Nexo Digital Studio", type: "Digital Business", tag: "Multi-currency Plans", desc: "Editorial agency landing page with transparent packages and direct WhatsApp brief delivery." } },
+];
+
 let currentLang = "pt";
-let currentStageIndex = 0;
-let activeSlideSlot = "a";
-let stageTimer = null;
+let currentStage = 0;
+let slideSlot = "a";
 let currentFilter = "all";
+let activeArchiveIdx = 0;
+let autoTimer = null;
 
 const rootEl = document.documentElement;
-const giantWordEl = document.getElementById("giant-word");
-const stageEyebrowEl = document.getElementById("stage-eyebrow");
-const stageTitleEl = document.getElementById("stage-title");
-const glassIndexEl = document.getElementById("glass-index");
-const glassTagEl = document.getElementById("glass-tag");
-const glassTitleEl = document.getElementById("glass-title");
-const glassDescEl = document.getElementById("glass-desc");
-const glassSpecsEl = document.getElementById("glass-specs");
-const stageLinkEl = document.getElementById("stage-link");
-const chipTopEl = document.getElementById("float-chip-top");
-const chipBotEl = document.getElementById("float-chip-bottom");
-const slideA = document.getElementById("slide-a");
-const slideB = document.getElementById("slide-b");
-const orbButtons = document.querySelectorAll(".orb-btn");
+const giantWordEl = document.getElementById("hero-giant-word");
 
-function updateStage(index, animate = true) {
-    currentStageIndex = index;
-    const item = STAGE_ITEMS[index];
+/* Hero Universe Switcher */
+function setUniverse(idx, animate = true) {
+    currentStage = idx;
+    const item = HERO_UNIVERSES[idx];
     const copy = item[currentLang];
 
-    rootEl.style.setProperty("--hero-bg-edge", item.edge);
-    rootEl.style.setProperty("--hero-bg-center", item.center);
-    rootEl.style.setProperty("--stage-accent", item.accent);
-    rootEl.style.setProperty("--stage-glow", item.glow);
+    rootEl.style.setProperty("--hero-edge", item.edge);
+    rootEl.style.setProperty("--hero-center", item.center);
+    rootEl.style.setProperty("--accent", item.accent);
+    rootEl.style.setProperty("--accent-glow", item.glow);
 
     if (animate && giantWordEl.textContent !== item.word) {
         giantWordEl.classList.add("is-switching");
-        setTimeout(() => {
-            giantWordEl.textContent = item.word;
-            giantWordEl.classList.remove("is-switching");
-        }, 180);
+        setTimeout(() => { giantWordEl.textContent = item.word; giantWordEl.classList.remove("is-switching"); }, 180);
     } else {
         giantWordEl.textContent = item.word;
     }
 
-    stageEyebrowEl.textContent = copy.eyebrow;
-    stageTitleEl.textContent = copy.title;
-    glassIndexEl.textContent = `0${index + 1} / 0${STAGE_ITEMS.length}`;
-    glassTagEl.textContent = copy.tag;
-    glassTitleEl.textContent = copy.title;
-    glassDescEl.textContent = copy.desc;
-    chipTopEl.textContent = copy.chipTop;
-    chipBotEl.textContent = copy.chipBot;
-    stageLinkEl.href = item.url;
-    glassSpecsEl.innerHTML = copy.specs.map((s) => `<li><span>✦</span><span>${s}</span></li>`).join("");
+    document.getElementById("hero-index").textContent = copy.idx;
+    document.getElementById("dossier-cat").textContent = copy.cat;
+    document.getElementById("dossier-tag").textContent = copy.tag;
+    document.getElementById("dossier-title").textContent = copy.title;
+    document.getElementById("dossier-desc").textContent = copy.desc;
+    document.getElementById("dossier-link").href = item.url;
+    document.getElementById("hero-frame-link").href = item.url;
 
-    const currentImg = activeSlideSlot === "a" ? slideA : slideB;
-    const nextImg = activeSlideSlot === "a" ? slideB : slideA;
-
-    if (animate && !currentImg.src.endsWith(item.image)) {
-        nextImg.classList.remove("is-exiting", "is-active");
-        nextImg.src = item.image;
-        nextImg.alt = copy.title;
-        nextImg.removeAttribute("aria-hidden");
-        void nextImg.offsetWidth;
-        currentImg.classList.remove("is-active");
-        currentImg.classList.add("is-exiting");
-        currentImg.setAttribute("aria-hidden", "true");
-        nextImg.classList.add("is-active");
-        activeSlideSlot = activeSlideSlot === "a" ? "b" : "a";
+    const cur = slideSlot === "a" ? document.getElementById("hero-slide-a") : document.getElementById("hero-slide-b");
+    const next = slideSlot === "a" ? document.getElementById("hero-slide-b") : document.getElementById("hero-slide-a");
+    if (animate && !cur.src.endsWith(item.image)) {
+        next.classList.remove("is-exiting", "is-active");
+        next.src = item.image;
+        next.alt = copy.title;
+        next.removeAttribute("aria-hidden");
+        void next.offsetWidth;
+        cur.classList.remove("is-active");
+        cur.classList.add("is-exiting");
+        cur.setAttribute("aria-hidden", "true");
+        next.classList.add("is-active");
+        slideSlot = slideSlot === "a" ? "b" : "a";
     } else {
-        currentImg.src = item.image;
-        currentImg.alt = copy.title;
+        cur.src = item.image;
+        cur.alt = copy.title;
     }
 
-    orbButtons.forEach((btn, idx) => {
-        const on = idx === index;
-        btn.classList.toggle("is-active", on);
-        btn.setAttribute("aria-selected", String(on));
+    document.querySelectorAll(".orb-item").forEach((btn, i) => {
+        btn.classList.toggle("is-active", i === idx);
+        btn.setAttribute("aria-selected", String(i === idx));
     });
 }
 
-function startStageAutoplay() {
+function startAuto() {
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    stopStageAutoplay();
-    stageTimer = window.setInterval(() => {
-        updateStage((currentStageIndex + 1) % STAGE_ITEMS.length, true);
-    }, 5600);
+    clearInterval(autoTimer);
+    autoTimer = setInterval(() => setUniverse((currentStage + 1) % HERO_UNIVERSES.length, true), 5800);
 }
 
-function stopStageAutoplay() {
-    if (stageTimer) { window.clearInterval(stageTimer); stageTimer = null; }
+document.querySelectorAll(".orb-item").forEach((b) => b.addEventListener("click", () => { setUniverse(Number(b.dataset.stage), true); startAuto(); }));
+
+/* Interactive Editorial Archive */
+const archiveListEl = document.getElementById("archive-list");
+const previewFrame = document.getElementById("archive-preview-frame");
+const previewImg = document.getElementById("archive-preview-img");
+
+function updateArchivePreview(idx) {
+    activeArchiveIdx = idx;
+    const item = ARCHIVE_PROJECTS[idx];
+    const copy = item[currentLang];
+    if (!previewImg.src.endsWith(item.img)) {
+        previewFrame.classList.add("is-swapping");
+        setTimeout(() => {
+            previewImg.src = item.img;
+            previewImg.alt = copy.title;
+            previewFrame.classList.remove("is-swapping");
+        }, 140);
+    }
+    document.getElementById("archive-preview-num").textContent = item.num;
+    document.getElementById("archive-preview-tag").textContent = copy.tag;
+    document.getElementById("archive-preview-title").textContent = copy.title;
+    document.getElementById("archive-preview-desc").textContent = copy.desc;
+
+    archiveListEl.querySelectorAll(".archive-row").forEach((row) => {
+        row.classList.toggle("is-active", Number(row.dataset.idx) === idx);
+    });
 }
 
-orbButtons.forEach((btn) => {
-    btn.addEventListener("click", () => {
-        updateStage(Number(btn.dataset.stageIndex), true);
-        startStageAutoplay();
+function renderArchive() {
+    let firstVisible = -1;
+    archiveListEl.innerHTML = ARCHIVE_PROJECTS.map((p, idx) => {
+        const copy = p[currentLang];
+        const hidden = currentFilter !== "all" && p.cat !== currentFilter;
+        if (!hidden && firstVisible === -1) firstVisible = idx;
+        return `
+            <a class="archive-row${hidden ? " is-hidden" : ""}${idx === activeArchiveIdx ? " is-active" : ""}" href="${p.url}" target="_blank" rel="noopener noreferrer" data-idx="${idx}" data-cursor="ABRIR ↗">
+                <span class="row-num">${p.num}</span>
+                <div class="row-main">
+                    <h3>${copy.title}</h3>
+                    <div class="row-meta"><span>${copy.type}</span><span class="row-tag">${copy.tag}</span></div>
+                    <img class="row-mobile-thumb" src="${p.img}" alt="${copy.title}" loading="lazy">
+                </div>
+                <span class="row-arrow" aria-hidden="true">↗</span>
+            </a>
+        `;
+    }).join("");
+
+    archiveListEl.querySelectorAll(".archive-row").forEach((row) => {
+        const idx = Number(row.dataset.idx);
+        row.addEventListener("mouseenter", () => updateArchivePreview(idx));
+        row.addEventListener("focus", () => updateArchivePreview(idx));
+    });
+
+    if (firstVisible !== -1) updateArchivePreview(firstVisible);
+    bindCursorTargets();
+}
+
+document.querySelectorAll(".filter-tab").forEach((tab) => {
+    tab.addEventListener("click", () => {
+        currentFilter = tab.dataset.filter;
+        document.querySelectorAll(".filter-tab").forEach((t) => { t.classList.toggle("is-active", t === tab); t.setAttribute("aria-pressed", String(t === tab)); });
+        renderArchive();
     });
 });
 
-/* Subtle 3D Pointer Tilt on Center Stage (desktop only) */
-const deviceStage = document.getElementById("device-stage");
-const cinemaHero = document.getElementById("hero");
-if (window.matchMedia("(pointer: fine)").matches && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-    cinemaHero.addEventListener("mousemove", (e) => {
-        const rect = cinemaHero.getBoundingClientRect();
-        const x = (e.clientX - rect.left) / rect.width - 0.5;
-        const y = (e.clientY - rect.top) / rect.height - 0.5;
-        deviceStage.style.transform = `rotateY(${x * 9}deg) rotateX(${-y * 7}deg)`;
-    });
-    cinemaHero.addEventListener("mouseleave", () => {
-        deviceStage.style.transform = "";
-    });
-}
-
-/* Pointer Spotlight on Cards */
-document.querySelectorAll(".spotlight-card").forEach((card) => {
-    card.addEventListener("mousemove", (e) => {
-        const rect = card.getBoundingClientRect();
-        card.style.setProperty("--mx", `${e.clientX - rect.left}px`);
-        card.style.setProperty("--my", `${e.clientY - rect.top}px`);
-    });
-});
-
-/* Header Scroll Solidify */
+/* Scroll Progress + Layered Parallax */
+const progressBar = document.getElementById("scroll-progress");
 const siteHeader = document.getElementById("top");
+const giantLayer = document.getElementById("hero-giant-layer");
+const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
 window.addEventListener("scroll", () => {
-    siteHeader.classList.toggle("is-scrolled", window.scrollY > 24);
+    const scrollTop = window.scrollY;
+    const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+    progressBar.style.width = maxScroll > 0 ? `${(scrollTop / maxScroll) * 100}%` : "0%";
+    siteHeader.classList.toggle("is-scrolled", scrollTop > 28);
+
+    if (!reducedMotion && scrollTop < window.innerHeight * 1.2) {
+        giantLayer.style.transform = `translateY(${scrollTop * 0.16}px)`;
+    }
+    if (!reducedMotion) {
+        document.querySelectorAll("[data-parallax]").forEach((el) => {
+            const rect = el.getBoundingClientRect();
+            const speed = Number(el.dataset.parallax) || 0.06;
+            const offset = (rect.top - window.innerHeight * 0.5) * speed;
+            el.style.transform = `translateY(${offset.toFixed(1)}px)`;
+        });
+    }
+    revealInView();
 }, { passive: true });
 
-/* Project Filters */
-const filterButtons = document.querySelectorAll(".filter-btn");
-const projectsGrid = document.getElementById("projects-grid");
-const projectCards = document.querySelectorAll(".project-card");
-const resultsCounter = document.getElementById("results-counter");
+/* Subtle Mouse Parallax on Hero Visual + Magnetic Buttons + Custom Cursor */
+const finePointer = window.matchMedia("(pointer: fine)").matches && !reducedMotion;
+const cursorEl = document.getElementById("custom-cursor");
+const cursorLabel = document.getElementById("cursor-label");
+const visualFrame = document.getElementById("visual-frame");
 
-function applyFilter(category) {
-    currentFilter = category;
-    let visibleCount = 0;
-    projectsGrid.classList.toggle("is-filtered", category !== "all");
-    projectCards.forEach((card) => {
-        const matches = category === "all" || card.dataset.category === category;
-        card.classList.toggle("is-hidden", !matches);
-        if (matches) { visibleCount += 1; card.classList.add("is-visible"); }
+if (finePointer) {
+    let cx = 0, cy = 0, tx = 0, ty = 0;
+    document.addEventListener("mousemove", (e) => {
+        tx = e.clientX; ty = e.clientY;
+        cursorEl.classList.add("is-visible");
     });
-    filterButtons.forEach((btn) => {
-        const on = btn.dataset.filter === category;
-        btn.classList.toggle("is-active", on);
-        btn.setAttribute("aria-pressed", String(on));
+    document.addEventListener("mouseleave", () => cursorEl.classList.remove("is-visible"));
+
+    (function animateCursor() {
+        cx += (tx - cx) * 0.18;
+        cy += (ty - cy) * 0.18;
+        cursorEl.style.left = `${cx}px`;
+        cursorEl.style.top = `${cy}px`;
+        requestAnimationFrame(animateCursor);
+    })();
+
+    const heroEl = document.getElementById("hero");
+    heroEl.addEventListener("mousemove", (e) => {
+        const r = heroEl.getBoundingClientRect();
+        const x = (e.clientX - r.left) / r.width - 0.5;
+        const y = (e.clientY - r.top) / r.height - 0.5;
+        visualFrame.style.transform = `translate3d(${x * -14}px, ${y * -10}px, 0)`;
     });
-    resultsCounter.textContent = TRANSLATIONS[currentLang].showingCount(visibleCount);
+    heroEl.addEventListener("mouseleave", () => { visualFrame.style.transform = ""; });
+
+    document.querySelectorAll(".magnetic").forEach((btn) => {
+        btn.addEventListener("mousemove", (e) => {
+            const r = btn.getBoundingClientRect();
+            const dx = (e.clientX - (r.left + r.width / 2)) * 0.18;
+            const dy = (e.clientY - (r.top + r.height / 2)) * 0.18;
+            btn.style.transform = `translate(${dx}px, ${dy}px)`;
+        });
+        btn.addEventListener("mouseleave", () => { btn.style.transform = ""; });
+    });
 }
 
-filterButtons.forEach((btn) => btn.addEventListener("click", () => applyFilter(btn.dataset.filter)));
+function bindCursorTargets() {
+    if (!finePointer) return;
+    document.querySelectorAll("[data-cursor]").forEach((el) => {
+        if (el.dataset.cursorBound) return;
+        el.dataset.cursorBound = "1";
+        el.addEventListener("mouseenter", () => {
+            cursorLabel.textContent = el.dataset.cursor;
+            cursorEl.classList.add("is-expanded");
+        });
+        el.addEventListener("mouseleave", () => {
+            cursorEl.classList.remove("is-expanded");
+            cursorLabel.textContent = "";
+        });
+    });
+}
 
 /* Language Switcher */
+let hasInitializedLang = false;
 function setLanguage(lang) {
     if (!TRANSLATIONS[lang]) return;
+    if (hasInitializedLang) document.body.classList.add("lang-switched");
     currentLang = lang;
     const dict = TRANSLATIONS[lang];
     document.documentElement.lang = lang === "pt" ? "pt-AO" : "en";
@@ -499,14 +405,15 @@ function setLanguage(lang) {
     document.querySelectorAll("[data-i18n]").forEach((el) => { if (dict[el.dataset.i18n]) el.textContent = dict[el.dataset.i18n]; });
     document.querySelectorAll("[data-i18n-html]").forEach((el) => { if (dict[el.dataset.i18nHtml]) el.innerHTML = dict[el.dataset.i18nHtml]; });
     document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => { if (dict[el.dataset.i18nPlaceholder]) el.setAttribute("placeholder", dict[el.dataset.i18nPlaceholder]); });
-    const quickWaUrl = `https://wa.me/244959863822?text=${encodeURIComponent(dict.waQuickMsg)}`;
-    document.querySelectorAll("[data-wa-quick]").forEach((el) => { el.href = quickWaUrl; });
+    const waUrl = `https://wa.me/244959863822?text=${encodeURIComponent(dict.waQuickMsg)}`;
+    document.querySelectorAll("[data-wa-quick]").forEach((el) => { el.href = waUrl; });
     document.querySelectorAll(".lang-btn").forEach((b) => { b.classList.toggle("is-active", b.dataset.lang === lang); b.setAttribute("aria-pressed", String(b.dataset.lang === lang)); });
-    updateStage(currentStageIndex, false);
-    applyFilter(currentFilter);
+    setUniverse(currentStage, false);
+    renderArchive();
+    revealInView();
+    hasInitializedLang = true;
     try { localStorage.setItem("clutch_portfolio_lang", lang); } catch {}
 }
-
 document.querySelectorAll(".lang-btn").forEach((b) => b.addEventListener("click", () => setLanguage(b.dataset.lang)));
 
 /* Mobile Drawer */
@@ -515,7 +422,7 @@ const mobileDrawer = document.getElementById("mobile-drawer");
 const drawerBackdrop = document.getElementById("drawer-backdrop");
 const drawerClose = document.getElementById("drawer-close");
 function openDrawer() { mobileDrawer.classList.add("is-open"); mobileDrawer.setAttribute("aria-hidden", "false"); drawerBackdrop.hidden = false; requestAnimationFrame(() => drawerBackdrop.classList.add("is-visible")); menuToggle.setAttribute("aria-expanded", "true"); document.body.classList.add("drawer-open"); drawerClose.focus(); }
-function closeDrawer() { mobileDrawer.classList.remove("is-open"); mobileDrawer.setAttribute("aria-hidden", "true"); drawerBackdrop.classList.remove("is-visible"); menuToggle.setAttribute("aria-expanded", "false"); document.body.classList.remove("drawer-open"); setTimeout(() => { if (!mobileDrawer.classList.contains("is-open")) drawerBackdrop.hidden = true; }, 220); }
+function closeDrawer() { mobileDrawer.classList.remove("is-open"); mobileDrawer.setAttribute("aria-hidden", "true"); drawerBackdrop.classList.remove("is-visible"); menuToggle.setAttribute("aria-expanded", "false"); document.body.classList.remove("drawer-open"); setTimeout(() => { if (!mobileDrawer.classList.contains("is-open")) drawerBackdrop.hidden = true; }, 240); }
 menuToggle.addEventListener("click", openDrawer);
 drawerClose.addEventListener("click", closeDrawer);
 drawerBackdrop.addEventListener("click", closeDrawer);
@@ -527,46 +434,76 @@ const contactForm = document.getElementById("contact-form");
 const emailButton = document.getElementById("send-email");
 const formStatus = document.getElementById("form-status");
 
-function validateAndCollect() {
+function collectForm() {
     const dict = TRANSLATIONS[currentLang];
     const name = contactForm.elements.name.value.trim();
     const email = contactForm.elements.email.value.trim();
     const project = contactForm.elements.project.value.trim();
     const message = contactForm.elements.message.value.trim();
     formStatus.classList.remove("is-error");
-    if (!name || !project || !message) { formStatus.textContent = dict.formErrorRequired; formStatus.classList.add("is-error"); return null; }
-    if (email && !contactForm.elements.email.checkValidity()) { formStatus.textContent = dict.formErrorEmail; formStatus.classList.add("is-error"); return null; }
+    if (!name || !project || !message) { formStatus.textContent = dict.errReq; formStatus.classList.add("is-error"); return null; }
+    if (email && !contactForm.elements.email.checkValidity()) { formStatus.textContent = dict.errEmail; formStatus.classList.add("is-error"); return null; }
     const L = dict.msgLabels;
-    return { name, body: [`${L.name}: ${name}`, `${L.email}: ${email || L.notProvided}`, `${L.project}: ${project}`, "", `${L.details}:`, message].join("\n") };
+    return { name, body: [`${L.name}: ${name}`, `${L.email}: ${email || L.none}`, `${L.project}: ${project}`, "", `${L.details}:`, message].join("\n") };
 }
 
 contactForm.addEventListener("submit", (e) => {
     e.preventDefault();
-    const p = validateAndCollect();
+    const p = collectForm();
     if (!p) return;
     const dict = TRANSLATIONS[currentLang];
-    formStatus.textContent = dict.formSuccessWa;
+    formStatus.textContent = dict.okWa;
     window.open(`https://wa.me/244959863822?text=${encodeURIComponent(`${dict.msgHeading}\n\n${p.body}`)}`, "_blank", "noopener");
 });
 
 emailButton.addEventListener("click", () => {
-    const p = validateAndCollect();
+    const p = collectForm();
     if (!p) return;
     const dict = TRANSLATIONS[currentLang];
-    formStatus.textContent = dict.formSuccessEmail;
+    formStatus.textContent = dict.okEmail;
     window.open(`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent("clutch.jcs26@gmail.com")}&su=${encodeURIComponent(`${dict.msgHeading} — ${p.name}`)}&body=${encodeURIComponent(p.body)}`, "_blank", "noopener");
 });
 
-/* Scroll Reveal */
-const revealEls = document.querySelectorAll(".reveal");
-if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+/* Scroll Reveal (also guarantees instant reveal on anchor/hash jumps) */
+const revealEls = Array.from(document.querySelectorAll(".reveal"));
+function revealInView() {
+    const thresholdY = window.innerHeight * 0.98;
+    revealEls.forEach((el) => {
+        if (el.classList.contains("is-visible")) return;
+        const rect = el.getBoundingClientRect();
+        if (rect.top <= thresholdY) el.classList.add("is-visible");
+    });
+}
+
+if ("IntersectionObserver" in window && !reducedMotion) {
     const obs = new IntersectionObserver((entries) => {
-        entries.forEach((en) => { if (en.isIntersecting) { en.target.classList.add("is-visible"); obs.unobserve(en.target); } });
-    }, { threshold: 0.08, rootMargin: "0px 0px -24px 0px" });
+        entries.forEach((en) => {
+            if (en.isIntersecting) {
+                en.target.classList.add("is-visible");
+                obs.unobserve(en.target);
+            }
+        });
+    }, { threshold: 0.01, rootMargin: "0px 0px 40px 0px" });
     revealEls.forEach((el) => obs.observe(el));
 } else {
     revealEls.forEach((el) => el.classList.add("is-visible"));
 }
+
+function revealTargetSection(hash) {
+    if (!hash || hash === "#") return;
+    const target = document.querySelector(hash);
+    if (!target) return;
+    target.querySelectorAll(".reveal").forEach((el) => el.classList.add("is-visible"));
+    setTimeout(revealInView, 120);
+    setTimeout(revealInView, 450);
+}
+
+document.querySelectorAll('a[href^="#"]').forEach((link) => {
+    link.addEventListener("click", () => revealTargetSection(link.getAttribute("href")));
+});
+window.addEventListener("hashchange", () => revealTargetSection(window.location.hash));
+window.addEventListener("load", revealInView);
+revealInView();
 
 try {
     const saved = localStorage.getItem("clutch_portfolio_lang");
@@ -574,4 +511,5 @@ try {
 } catch {}
 
 setLanguage(currentLang);
-startStageAutoplay();
+bindCursorTargets();
+startAuto();
