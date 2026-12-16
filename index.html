@@ -13,6 +13,15 @@
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+    <!-- Editorial Preloader Curtain -->
+    <div class="preloader" id="preloader" aria-hidden="true">
+        <div class="preloader-inner">
+            <span class="preloader-brand">CLUTCH.JCS / 26</span>
+            <strong class="preloader-count" id="preloader-count">00</strong>
+            <div class="preloader-bar"><span id="preloader-fill"></span></div>
+        </div>
+    </div>
+
     <!-- Scroll Progress Hairline -->
     <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
 
@@ -205,6 +214,28 @@
         </section>
 
         <!-- =========================================================
+             ACT 01.5: PINNED HORIZONTAL CINEMA SHOWCASE RAIL (GSAP)
+             ========================================================= -->
+        <section class="h-showcase" id="destaques" aria-label="Destaques em movimento">
+            <div class="h-showcase-pin" id="h-showcase-pin">
+                <div class="container h-showcase-head">
+                    <div>
+                        <p class="eyebrow" data-i18n="rail.eyebrow">Experiências em Movimento · 01 — 04</p>
+                        <h2 data-i18n-html="rail.title">Quatro mundos desenhados<br><em>para parar o scroll.</em></h2>
+                    </div>
+                    <div class="h-rail-meta">
+                        <span class="h-rail-hint" data-i18n="rail.hint">Desliza para percorrer →</span>
+                        <div class="h-rail-track-bar"><span id="rail-progress"></span></div>
+                    </div>
+                </div>
+
+                <div class="h-rail-viewport">
+                    <div class="h-rail-track" id="h-rail-track"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
              ACT 02: INTERACTIVE EDITORIAL ARCHIVE (HOVER PREVIEW + ASYMMETRIC SPREAD)
              ========================================================= -->
         <section class="archive-section" id="projetos">
@@ -266,6 +297,7 @@
                     </div>
 
                     <div class="process-rows">
+                        <div class="process-spine" aria-hidden="true"><span id="process-spine-fill"></span></div>
                         <article class="process-row reveal">
                             <span class="p-num">01</span>
                             <div class="p-content">
@@ -321,8 +353,8 @@
                     </p>
 
                     <div class="studio-metrics">
-                        <div><strong>08</strong><span data-i18n="about.m1">Demos ao vivo</span></div>
-                        <div><strong>04</strong><span data-i18n="about.m2">Moedas suportadas</span></div>
+                        <div><strong data-count="8" data-pad="2">08</strong><span data-i18n="about.m1">Demos ao vivo</span></div>
+                        <div><strong data-count="4" data-pad="2">04</strong><span data-i18n="about.m2">Moedas suportadas</span></div>
                         <div><strong>&lt; 24h</strong><span data-i18n="about.m3">Resposta direta</span></div>
                     </div>
                 </div>
@@ -427,6 +459,9 @@
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js" defer></script>
+    <script src="script.js" defer></script>
 </body>
 </html>

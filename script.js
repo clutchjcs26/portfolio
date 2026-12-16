@@ -19,6 +19,10 @@ const TRANSLATIONS = {
         "stage.t2": "Lumière",
         "stage.t3": "Áurea",
         "marquee.text": "<span>DIREÇÃO DE ARTE EDITORIAL</span><i>✦</i><span>CONVERSÃO NO WHATSAPP</span><i>✦</i><span>PT/EN &amp; MULTI-MOEDA (KZ · € · $ · R$)</span><i>✦</i><span>ZERO OVERFLOW MOBILE</span><i>✦</i><span>MOTION DESIGN FLUIDO</span><i>✦</i>",
+        "rail.eyebrow": "Experiências em Movimento · 01 — 04",
+        "rail.title": "Quatro mundos desenhados<br><em>para parar o scroll.</em>",
+        "rail.hint": "Desliza para percorrer →",
+        railOpen: "Abrir experiência ao vivo",
         "projects.eyebrow": "Arquivo Selecionado · 2026",
         "projects.title": "Oito universos digitais,<br><em>cada um com alma própria.</em>",
         "filter.all": "Todos",
@@ -88,6 +92,10 @@ const TRANSLATIONS = {
         "stage.t2": "Lumière",
         "stage.t3": "Áurea",
         "marquee.text": "<span>EDITORIAL ART DIRECTION</span><i>✦</i><span>DIRECT WHATSAPP CONVERSION</span><i>✦</i><span>PT/EN &amp; MULTI-CURRENCY (KZ · € · $ · R$)</span><i>✦</i><span>ZERO MOBILE OVERFLOW</span><i>✦</i><span>FLUID MOTION DESIGN</span><i>✦</i>",
+        "rail.eyebrow": "Experiences in Motion · 01 — 04",
+        "rail.title": "Four digital worlds built<br><em>to stop the scroll.</em>",
+        "rail.hint": "Scroll to explore →",
+        railOpen: "Launch live experience",
         "projects.eyebrow": "Selected Archive · 2026",
         "projects.title": "Eight digital worlds,<br><em>each with its own pulse.</em>",
         "filter.all": "All",
@@ -245,6 +253,33 @@ function startAuto() {
 
 document.querySelectorAll(".orb-item").forEach((b) => b.addEventListener("click", () => { setUniverse(Number(b.dataset.stage), true); startAuto(); }));
 
+/* Pinned Horizontal Featured Rail */
+const railTrackEl = document.getElementById("h-rail-track");
+function renderHorizontalRail() {
+    if (!railTrackEl) return;
+    const dict = TRANSLATIONS[currentLang];
+    railTrackEl.innerHTML = HERO_UNIVERSES.map((u, i) => {
+        const copy = u[currentLang];
+        return `
+            <a class="h-card" href="${u.url}" target="_blank" rel="noopener noreferrer" data-cursor="DEMO ↗">
+                <div class="h-card-media">
+                    <img src="${u.image}" alt="${copy.title}" loading="lazy">
+                    <span class="h-card-index">0${i + 1} / 04</span>
+                </div>
+                <div class="h-card-body">
+                    <div>
+                        <span class="h-card-cat">${copy.cat} · ${copy.tag}</span>
+                        <h3>${copy.title}</h3>
+                        <p>${copy.desc}</p>
+                    </div>
+                    <span class="h-card-cta"><span>${dict.railOpen}</span><span aria-hidden="true">↗</span></span>
+                </div>
+            </a>
+        `;
+    }).join("");
+    bindCursorTargets();
+}
+
 /* Interactive Editorial Archive */
 const archiveListEl = document.getElementById("archive-list");
 const previewFrame = document.getElementById("archive-preview-frame");
@@ -255,12 +290,31 @@ function updateArchivePreview(idx) {
     const item = ARCHIVE_PROJECTS[idx];
     const copy = item[currentLang];
     if (!previewImg.src.endsWith(item.img)) {
-        previewFrame.classList.add("is-swapping");
-        setTimeout(() => {
-            previewImg.src = item.img;
-            previewImg.alt = copy.title;
-            previewFrame.classList.remove("is-swapping");
-        }, 140);
+        if (window.gsap && !reducedMotion) {
+            gsap.killTweensOf(previewImg);
+            gsap.to(previewImg, {
+                opacity: 0.25,
+                scale: 1.06,
+                duration: 0.16,
+                ease: "power2.out",
+                onComplete: () => {
+                    previewImg.src = item.img;
+                    previewImg.alt = copy.title;
+                    gsap.fromTo(
+                        previewImg,
+                        { opacity: 0.35, scale: 1.08, clipPath: "inset(0 0 18% 0)" },
+                        { opacity: 1, scale: 1, clipPath: "inset(0 0 0% 0)", duration: 0.48, ease: "expo.out" }
+                    );
+                },
+            });
+        } else {
+            previewFrame.classList.add("is-swapping");
+            setTimeout(() => {
+                previewImg.src = item.img;
+                previewImg.alt = copy.title;
+                previewFrame.classList.remove("is-swapping");
+            }, 140);
+        }
     }
     document.getElementById("archive-preview-num").textContent = item.num;
     document.getElementById("archive-preview-tag").textContent = copy.tag;
@@ -409,8 +463,10 @@ function setLanguage(lang) {
     document.querySelectorAll("[data-wa-quick]").forEach((el) => { el.href = waUrl; });
     document.querySelectorAll(".lang-btn").forEach((b) => { b.classList.toggle("is-active", b.dataset.lang === lang); b.setAttribute("aria-pressed", String(b.dataset.lang === lang)); });
     setUniverse(currentStage, false);
+    renderHorizontalRail();
     renderArchive();
     revealInView();
+    if (window.ScrollTrigger) ScrollTrigger.refresh();
     hasInitializedLang = true;
     try { localStorage.setItem("clutch_portfolio_lang", lang); } catch {}
 }
@@ -493,9 +549,13 @@ function revealTargetSection(hash) {
     if (!hash || hash === "#") return;
     const target = document.querySelector(hash);
     if (!target) return;
-    target.querySelectorAll(".reveal").forEach((el) => el.classList.add("is-visible"));
-    setTimeout(revealInView, 120);
-    setTimeout(revealInView, 450);
+    const limitY = target.getBoundingClientRect().top + window.scrollY + window.innerHeight;
+    revealEls.forEach((el) => {
+        const elY = el.getBoundingClientRect().top + window.scrollY;
+        if (elY <= limitY || target.contains(el)) el.classList.add("is-visible");
+    });
+    setTimeout(revealInView, 150);
+    setTimeout(revealInView, 500);
 }
 
 document.querySelectorAll('a[href^="#"]').forEach((link) => {
@@ -513,3 +573,159 @@ try {
 setLanguage(currentLang);
 bindCursorTargets();
 startAuto();
+
+/* =========================================================
+   GSAP 3 + SCROLLTRIGGER + LENIS CINEMATIC MOTION ENGINE
+   ========================================================= */
+(function initMotionEngine() {
+    const preloader = document.getElementById("preloader");
+    const preCount = document.getElementById("preloader-count");
+    const preFill = document.getElementById("preloader-fill");
+    const hasSeenPreloader = (() => { try { return sessionStorage.getItem("clutch_seen_loader") === "1"; } catch { return false; } })();
+
+    function dismissPreloaderImmediate() {
+        if (preloader) preloader.classList.add("is-done");
+    }
+
+    if (reducedMotion || !window.gsap) {
+        dismissPreloaderImmediate();
+        const spine = document.getElementById("process-spine-fill");
+        if (spine) spine.style.height = "100%";
+        return;
+    }
+
+    gsap.registerPlugin(ScrollTrigger);
+
+    /* 1. Preloader Curtain (fast 620ms on first visit, instant skip on repeat) */
+    if (preloader && !hasSeenPreloader) {
+        const counter = { val: 0 };
+        const tl = gsap.timeline({
+            onComplete: () => {
+                preloader.classList.add("is-done");
+                try { sessionStorage.setItem("clutch_seen_loader", "1"); } catch {}
+                ScrollTrigger.refresh();
+            },
+        });
+        tl.to(counter, {
+            val: 100,
+            duration: 0.52,
+            ease: "power2.out",
+            onUpdate: () => {
+                const n = Math.round(counter.val);
+                if (preCount) preCount.textContent = String(n).padStart(2, "0");
+                if (preFill) preFill.style.width = `${n}%`;
+            },
+        }).to(preloader, { yPercent: -100, duration: 0.52, ease: "expo.inOut" });
+    } else {
+        dismissPreloaderImmediate();
+    }
+
+    /* 2. Lenis Smooth Scrolling synced to GSAP ticker (zero scroll hijacking on touch) */
+    let lenis = null;
+    if (window.Lenis && window.matchMedia("(pointer: fine)").matches) {
+        lenis = new Lenis({ duration: 1.05, easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)), smoothWheel: true });
+        lenis.on("scroll", ScrollTrigger.update);
+        gsap.ticker.add((time) => lenis.raf(time * 1000));
+        gsap.ticker.lagSmoothing(0);
+
+        document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+            anchor.addEventListener("click", (e) => {
+                const hash = anchor.getAttribute("href");
+                if (!hash || hash === "#") return;
+                const target = document.querySelector(hash);
+                if (target && lenis) {
+                    e.preventDefault();
+                    revealTargetSection(hash);
+                    lenis.scrollTo(target, { offset: -64, duration: 0.9 });
+                    history.replaceState(null, "", hash);
+                }
+            });
+        });
+    }
+
+    /* 3. Desktop Pinned Horizontal Showcase Rail */
+    const mm = gsap.matchMedia();
+    mm.add("(min-width: 1025px)", () => {
+        const pinEl = document.getElementById("h-showcase-pin");
+        const trackEl = document.getElementById("h-rail-track");
+        const barEl = document.getElementById("rail-progress");
+        if (!pinEl || !trackEl) return;
+
+        const getScrollDist = () => Math.max(0, trackEl.scrollWidth - window.innerWidth + 80);
+        gsap.to(trackEl, {
+            x: () => -getScrollDist(),
+            ease: "none",
+            scrollTrigger: {
+                trigger: pinEl,
+                start: "top top",
+                end: () => `+=${Math.max(900, getScrollDist())}`,
+                pin: true,
+                scrub: 0.85,
+                invalidateOnRefresh: true,
+                onUpdate: (self) => {
+                    if (barEl) barEl.style.width = `${Math.max(12, self.progress * 100)}%`;
+                },
+            },
+        });
+    });
+
+    /* 4. Scrubbed Process Spine Hairline */
+    const spineFill = document.getElementById("process-spine-fill");
+    if (spineFill) {
+        gsap.to(spineFill, {
+            height: "100%",
+            ease: "none",
+            scrollTrigger: {
+                trigger: ".process-rows",
+                start: "top 75%",
+                end: "bottom 65%",
+                scrub: 0.6,
+            },
+        });
+    }
+
+    /* 5. Manifesto Counter-Drift on Scroll (subtle +-18px, zero overflow) */
+    const manifestoSpans = document.querySelectorAll(".manifesto-type span");
+    manifestoSpans.forEach((span, idx) => {
+        gsap.fromTo(
+            span,
+            { x: idx % 2 === 0 ? -16 : 16 },
+            {
+                x: idx % 2 === 0 ? 14 : -14,
+                ease: "none",
+                scrollTrigger: { trigger: ".manifesto-section", start: "top bottom", end: "bottom top", scrub: 0.8 },
+            }
+        );
+    });
+
+    /* 6. Studio Seal Gentle Rotation + Animated Metric Counters */
+    const studioSeal = document.querySelector(".studio-seal");
+    if (studioSeal) {
+        gsap.to(studioSeal, {
+            rotation: 28,
+            ease: "none",
+            scrollTrigger: { trigger: ".studio-section", start: "top bottom", end: "bottom top", scrub: 1 },
+        });
+    }
+
+    document.querySelectorAll("[data-count]").forEach((el) => {
+        const targetVal = Number(el.dataset.count) || 0;
+        const pad = Number(el.dataset.pad) || 0;
+        const state = { n: 0 };
+        ScrollTrigger.create({
+            trigger: el,
+            start: "top 92%",
+            once: true,
+            onEnter: () => {
+                gsap.to(state, {
+                    n: targetVal,
+                    duration: 1.1,
+                    ease: "power3.out",
+                    onUpdate: () => {
+                        el.textContent = String(Math.round(state.n)).padStart(pad, "0");
+                    },
+                });
+            },
+        });
+    });
+})();

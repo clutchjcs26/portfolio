@@ -34,6 +34,19 @@ button { background: none; border: 0; padding: 0; color: inherit; cursor: pointe
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .container { width: 100%; max-width: 1320px; margin-inline: auto; padding-inline: clamp(18px, 4vw, 56px); }
 
+/* Editorial Preloader Curtain */
+.preloader {
+    position: fixed; inset: 0; z-index: 120; background: #05070b;
+    display: flex; align-items: center; justify-content: center;
+    transition: opacity 420ms ease, visibility 420ms ease;
+}
+.preloader.is-done { opacity: 0; visibility: hidden; pointer-events: none; }
+.preloader-inner { width: min(340px, 80vw); display: grid; gap: 14px; }
+.preloader-brand { font-family: var(--font-display); font-size: 12px; font-weight: 800; letter-spacing: 0.22em; color: var(--muted); }
+.preloader-count { font-family: var(--font-serif); font-size: clamp(3.5rem, 8vw, 5.5rem); line-height: 0.9; font-weight: 400; color: var(--ink); }
+.preloader-bar { width: 100%; height: 1px; background: var(--hairline); overflow: hidden; }
+.preloader-bar span { display: block; width: 0%; height: 100%; background: var(--accent); }
+
 /* Scroll Progress Hairline */
 .scroll-progress {
     position: fixed; top: 0; left: 0; height: 2px; width: 0%; z-index: 80;
@@ -260,6 +273,37 @@ body.lang-switched .mask-inner { transform: translateY(0); animation: langFade 2
 @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 
 /* =========================================================
+   ACT 01.5: PINNED HORIZONTAL CINEMA SHOWCASE RAIL
+   ========================================================= */
+.h-showcase { position: relative; background: #06080d; border-bottom: 1px solid var(--hairline); overflow: hidden; }
+.h-showcase-pin { min-height: 100svh; display: flex; flex-direction: column; justify-content: center; gap: clamp(24px, 3vw, 40px); padding: clamp(72px, 8vw, 100px) 0 clamp(48px, 5vw, 72px); }
+.h-showcase-head { display: flex; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; gap: 20px; }
+.h-showcase-head h2 { font-family: var(--font-serif); font-size: clamp(2.15rem, 4.2vw, 3.6rem); line-height: 1.02; margin: 0; }
+.h-rail-meta { display: grid; gap: 10px; min-width: 210px; }
+.h-rail-hint { font-size: 11px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
+.h-rail-track-bar { width: 100%; height: 2px; background: var(--hairline); overflow: hidden; }
+.h-rail-track-bar span { display: block; width: 12%; height: 100%; background: var(--accent); transform-origin: left; }
+
+.h-rail-viewport { width: 100%; overflow: hidden; }
+.h-rail-track { display: flex; gap: clamp(18px, 2.6vw, 34px); padding-inline: clamp(18px, 4vw, 56px); width: max-content; will-change: transform; }
+.h-card {
+    position: relative; width: min(680px, 76vw); flex-shrink: 0;
+    display: grid; grid-template-columns: 1.12fr 0.88fr; border: 1px solid var(--hairline);
+    background: var(--surface); overflow: hidden; transition: border-color 280ms ease;
+}
+.h-card:hover { border-color: var(--accent); }
+.h-card-media { position: relative; aspect-ratio: 4 / 3; overflow: hidden; background: #0a0d14; }
+.h-card-media img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.06); transition: transform 700ms var(--ease-expo); }
+.h-card:hover .h-card-media img { transform: scale(1.12); }
+.h-card-index { position: absolute; top: 14px; left: 14px; padding: 5px 10px; background: rgba(8,10,15,0.78); backdrop-filter: blur(10px); border: 1px solid var(--hairline); font-size: 11px; font-weight: 800; letter-spacing: 0.14em; color: var(--accent); }
+.h-card-body { padding: clamp(20px, 2.5vw, 30px); display: flex; flex-direction: column; justify-content: space-between; gap: 16px; }
+.h-card-cat { font-size: 10.5px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); }
+.h-card-body h3 { font-family: var(--font-serif); font-size: clamp(1.85rem, 2.8vw, 2.45rem); line-height: 1.02; margin: 6px 0 10px; color: #fff; }
+.h-card-body p { margin: 0; font-size: 14px; color: var(--ink-soft); line-height: 1.6; }
+.h-card-cta { display: inline-flex; align-items: center; justify-content: space-between; padding-top: 14px; border-top: 1px solid var(--hairline); font-size: 11.5px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: #fff; transition: color 200ms ease; }
+.h-card:hover .h-card-cta { color: var(--accent); }
+
+/* =========================================================
    ACT 02: EDITORIAL ARCHIVE (STICKY PREVIEW + INTERACTIVE ROWS)
    ========================================================= */
 .archive-section { padding: clamp(72px, 8vw, 120px) 0; background: var(--bg); }
@@ -306,7 +350,7 @@ body.lang-switched .mask-inner { transform: translateY(0); animation: langFade 2
 /* =========================================================
    ACT 03: MANIFESTO + EDITORIAL PROCESS
    ========================================================= */
-.manifesto-section { padding: clamp(72px, 8vw, 124px) 0; background: var(--surface); border-block: 1px solid var(--hairline); }
+.manifesto-section { padding: clamp(72px, 8vw, 124px) 0; background: var(--surface); border-block: 1px solid var(--hairline); overflow: hidden; }
 .manifesto-type {
     display: flex; flex-direction: column; gap: 4px; margin-bottom: clamp(56px, 7vw, 96px);
     font-family: var(--font-display); font-size: clamp(1.95rem, 7.6vw, 7.2rem); font-weight: 800;
@@ -319,7 +363,9 @@ body.lang-switched .mask-inner { transform: translateY(0); animation: langFade 2
 .manifesto-type span:last-child { color: var(--accent); }
 
 .process-editorial { display: grid; grid-template-columns: minmax(0, 0.78fr) minmax(0, 1.22fr); gap: clamp(28px, 4.5vw, 64px); align-items: start; }
-.process-rows { border-top: 1px solid var(--hairline); }
+.process-rows { position: relative; border-top: 1px solid var(--hairline); padding-left: 24px; }
+.process-spine { position: absolute; left: 0; top: 0; bottom: 0; width: 2px; background: var(--hairline); }
+.process-spine span { display: block; width: 100%; height: 0%; background: var(--accent); }
 .process-row { display: grid; grid-template-columns: 74px minmax(0, 1fr); gap: 20px; padding: 28px 0; border-bottom: 1px solid var(--hairline); }
 .p-num { font-family: var(--font-serif); font-style: italic; font-size: 42px; line-height: 0.9; color: var(--accent); }
 .p-content h3 { font-family: var(--font-serif); font-size: 30px; line-height: 1.1; margin: 0 0 8px; }
@@ -350,6 +396,7 @@ body.lang-switched .mask-inner { transform: translateY(0); animation: langFade 2
 .atelier-scrim { position: absolute; inset: 0; background: linear-gradient(115deg, rgba(8,10,15,0.92) 0%, rgba(12,16,24,0.74) 55%, rgba(8,10,15,0.88) 100%); }
 
 .atelier-grid { display: grid; grid-template-columns: minmax(0, 0.96fr) minmax(0, 1.04fr); gap: clamp(28px, 4.5vw, 60px); align-items: start; }
+.atelier-grid > *, .atelier-form, .field { min-width: 0; max-width: 100%; }
 .atelier-lead { margin: 18px 0 30px; color: rgba(245,242,235,0.82); font-size: 16px; line-height: 1.72; max-width: 500px; }
 .direct-channels { border-top: 1px solid rgba(245,242,235,0.16); }
 .channel-line { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 14px 4px; border-bottom: 1px solid rgba(245,242,235,0.14); transition: padding-left 220ms var(--ease-expo), border-color 200ms ease; }
@@ -397,6 +444,11 @@ body.lang-switched .mask-inner { transform: translateY(0); animation: langFade 2
 /* Responsive */
 @media (max-width: 1024px) {
     .hero-editorial-grid, .archive-split, .process-editorial, .studio-grid, .atelier-grid { grid-template-columns: 1fr; }
+    .h-showcase-pin { min-height: auto; }
+    .h-rail-viewport { overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+    .h-rail-viewport::-webkit-scrollbar { display: none; }
+    .h-card { width: min(330px, 84vw); grid-template-columns: 1fr; scroll-snap-align: start; }
+    .h-rail-meta { display: none; }
     .archive-preview-col { display: none; }
     .row-mobile-thumb { display: block; }
     .archive-row { grid-template-columns: 36px minmax(0, 1fr) 40px; align-items: start; }
