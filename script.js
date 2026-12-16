@@ -484,6 +484,7 @@ drawerClose.addEventListener("click", closeDrawer);
 drawerBackdrop.addEventListener("click", closeDrawer);
 document.querySelectorAll("[data-drawer-close]").forEach((el) => el.addEventListener("click", closeDrawer));
 document.addEventListener("keydown", (e) => { if (e.key === "Escape" && mobileDrawer.classList.contains("is-open")) { closeDrawer(); menuToggle.focus(); } });
+window.addEventListener("resize", () => { if (window.innerWidth > 820 && mobileDrawer.classList.contains("is-open")) closeDrawer(); });
 
 /* Contact Form */
 const contactForm = document.getElementById("contact-form");
@@ -559,7 +560,15 @@ function revealTargetSection(hash) {
 }
 
 document.querySelectorAll('a[href^="#"]').forEach((link) => {
-    link.addEventListener("click", () => revealTargetSection(link.getAttribute("href")));
+    link.addEventListener("click", (e) => {
+        const hash = link.getAttribute("href");
+        if (hash === "#top") {
+            e.preventDefault();
+            window.scrollTo({ top: 0, behavior: "smooth" });
+            return;
+        }
+        revealTargetSection(hash);
+    });
 });
 window.addEventListener("hashchange", () => revealTargetSection(window.location.hash));
 window.addEventListener("load", revealInView);
@@ -632,6 +641,13 @@ startAuto();
             anchor.addEventListener("click", (e) => {
                 const hash = anchor.getAttribute("href");
                 if (!hash || hash === "#") return;
+                if ((hash === "#top" || hash === "#hero") && lenis) {
+                    e.preventDefault();
+                    lenis.scrollTo(0, { duration: 0.75, force: true });
+                    setTimeout(() => { if (window.scrollY > 60) window.scrollTo(0, 0); }, 850);
+                    history.replaceState(null, "", "#hero");
+                    return;
+                }
                 const target = document.querySelector(hash);
                 if (target && lenis) {
                     e.preventDefault();

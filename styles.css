@@ -21,6 +21,7 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; overflow-x: clip; max-width: 100%; }
+html.lenis, html.lenis body { height: auto; scroll-behavior: auto; }
 body {
     margin: 0; background: var(--bg); color: var(--ink);
     font-family: var(--font-sans); font-size: 16px; line-height: 1.6;
@@ -431,6 +432,10 @@ body.lang-switched .mask-inner { transform: translateY(0); animation: langFade 2
 .footer-inner { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px; font-size: 13px; color: var(--muted); }
 .footer-brand { display: flex; align-items: center; gap: 11px; color: var(--ink); }
 .footer-meta { display: flex; align-items: center; flex-wrap: wrap; gap: 18px; }
+.footer-meta a { color: var(--ink-soft); transition: color 180ms ease; }
+.footer-meta a:hover { color: var(--accent); text-decoration: underline; }
+section[id] { scroll-margin-top: 76px; }
+@media (min-width: 821px) { .mobile-drawer, .drawer-backdrop { display: none !important; } }
 
 /* Reveals */
 .reveal { opacity: 0; transform: translateY(28px); transition: opacity 720ms ease, transform 780ms var(--ease-expo); }
